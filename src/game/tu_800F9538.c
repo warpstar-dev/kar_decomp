@@ -1,0 +1,61 @@
+#include "types.h"
+#include "sysdolphin/baselib/gobjtypes.h"
+#include "game/gryaku.h"
+#include "game/grwork.h"
+#include "game/grcoll.h"
+#include "game/grglobal.h"
+#include "game/gryakuaudio.h"
+#include "game/gryakueffect.h"
+#include "game/gryakulib.h"
+#include "game/gryakufuncs.h"
+
+extern void fn_grYakuDashZoneDirLong_Init(HSD_GObj*);
+
+void fn_grYakuDashZoneDirLong_Phys(HSD_GObj* gobj);
+
+/* the kind's state rows and its GroundYakuFuncs (grYakuFuncTable[kind] points here) */
+GroundYakuStateFuncs var_grYakuDashZoneDirLong_StateTable[] = {
+    { { NULL, fn_grYakuDashZoneDirLong_Phys, NULL, NULL } },
+};
+
+/* kinds 4 / 5: a dash zone along its own axis (zone kind 1), the long dash (GrCommon.dat dashZone row 0) */
+GroundYakuFuncs var_grYakuDashZoneDirLong_Funcs = { var_grYakuDashZoneDirLong_StateTable, NULL, NULL, NULL, NULL };
+
+HSD_GObj* fn_grYakuDashZoneDirLong_Create(HSD_GObj* ground, s32 kind, s32 data_kind) {
+    HSD_GObj* gobj = gryaku_CreateCommonYakuByKind(kind, data_kind);
+    grYakuSetupFixed(gobj->user_data);
+    fn_grYakuDashZoneDirLong_Init(gobj);
+    return gobj;
+}
+
+HSD_GObj* fn_grYakuDashZoneDirLong_CreateMoving(HSD_GObj* ground, s32 kind, s32 data_kind) {
+    HSD_GObj* gobj = gryaku_CreateCommonYakuByKind(kind, data_kind);
+    grYakuSetupMoving(gobj->user_data);
+    fn_grYakuDashZoneDirLong_Init(gobj);
+    return gobj;
+}
+
+void fn_grYakuDashZoneDirLong_Init(HSD_GObj* gobj) {
+    GroundYaku* u = gobj->user_data;
+    GroundYakuCommonParam* d = u->data->param.common;
+    u->lc.common.zone = grcoll_FindZone(&u->coll, u->partsAll.parts[d->joint_index].jobj, 0);
+    u->lc.common.zone->voidPtr = u->gobj;
+    if (d->anchor_index != -1) {
+        grSyncIndexedAnchorJobjMatrix(u, d->anchor_index);
+    }
+    if (u->data->fgm_param != NULL) {
+        gryakuaudio_UpdateScaledJointFgmEmitter(gobj, d->joint_index);
+    }
+    Gr_StateChange(u, 0, 0, -1, 0, 0.0f, 1.0f, 0.0f);
+}
+
+void fn_grYakuDashZoneDirLong_Phys(HSD_GObj* gobj) {
+    GroundYaku* u = gobj->user_data;
+    GroundYakuCommonParam* d = u->data->param.common;
+    if (u->sync_anchor && d->anchor_index != -1) {
+        grSyncIndexedAnchorJobjMatrix(u, d->anchor_index);
+    }
+    if (u->data->fgm_param != NULL) {
+        gryakuaudio_UpdateScaledJointFgmEmitter(gobj, d->joint_index);
+    }
+}

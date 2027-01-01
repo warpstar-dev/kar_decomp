@@ -1,0 +1,11 @@
+__pycache__
+.cache/
+orig/*/*
+!orig/*/.gitkeep
+build/
+.ninja_*
+build.ninja
+objdiff.json
+compile_commands.json
+ctx.*
+*.ctx

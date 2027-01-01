@@ -1,0 +1,1659 @@
+Matching game/gmglobal.c
+# Data tables authored in the reference decomp, kept as named splits.
+Matching game/gmmain.c
+Matching game/gmupdate.c
+Matching game/gmscene.c
+Matching game/gmrace2d.c
+Matching game/gmlib.c
+Matching game/gmtutorialmovie.c
+Matching game/gmtitle.c
+Matching game/gmtitledebug.c
+Matching game/gmopeningmovie.c
+Matching game/gmtitledemo.c
+Matching game/gmautodemo.c
+Matching game/gmpad.c
+Matching game/gmdebugmenu.c
+Matching game/gmracecommon.c
+Matching game/gmintrofade.c
+Matching game/gmracenormal.c
+Matching game/gmrace3d.c
+Matching game/gmhandicap.c
+Matching game/gmcpustat.c
+Matching game/gmmainmenu.c
+Matching game/gmselectmode.c
+Matching game/gmairridesettings.c
+Matching game/gmtopridesettings.c
+Matching game/gmcitysettings.c
+Matching game/gmlinkview.c
+Matching game/gmcssairride.c
+Matching game/gmcssairrideinput.c
+Matching game/gmcssairridescene.c
+Matching game/gmcsstopride.c
+Matching game/gmcityselect.c
+Matching game/gmcityselectscene.c
+Matching game/gmairrideselect.c
+Matching game/gmtoprideselect.c
+Matching game/gmairride.c
+Matching game/gmtopride.c
+Matching game/gmcitydata.c
+Matching game/gmcitytrial.c
+Matching game/gmdedede.c
+Matching game/gmpause.c
+Matching game/gmrecord.c
+Matching game/gmairrideresult.c
+Matching game/gmtoprideresult.c
+Matching game/gmresultscreen.c
+Matching game/gmcityplayer.c
+Matching game/gmradar.c
+Matching game/gmloadingstadium.c
+Matching game/gmstadiumselect.c
+Matching game/gmprogressive.c
+Matching game/gmdialogue.c
+Matching game/gmdialoguesub.c
+Matching game/gmdialoguestatus.c
+Matching game/gmspecialmovie.c
+Matching game/gmending3d.c
+Matching lib/NMWException.cpp mw_version=GC/2.6 cflags=runtime_cxx
+Matching lib/ptmf.c mw_version=GC/1.3.2
+Matching lib/MWRTTI.cpp mw_version=GC/2.6 cflags=runtime_cxx
+Matching lib/runtime.c mw_version=GC/1.3.2
+Matching lib/__mem.c mw_version=GC/1.3.2
+Matching Runtime.PPCEABI.H/global_destructor_chain.c mw_version=GC/1.3.2
+Matching Runtime.PPCEABI.H/__init_cpp_exceptions.cpp mw_version=GC/1.3.2
+Matching lib/Gecko_setjmp.c mw_version=GC/1.3.2
+Matching lib/Gecko_ExceptionPPC.cpp extab_padding=0255 cflags=exception
+Matching lib/GCN_mem_alloc.c mw_version=GC/1.3.2 cflags=runtime extra_cflags=readonly_strings
+Matching lib/abort_exit.c mw_version=GC/2.6 cflags=runtime
+Matching lib/alloc.c mw_version=GC/1.3.2 cflags=msl
+Matching lib/ansi_files.c mw_version=GC/2.6 cflags=runtime
+Matching lib/ansi_fp.c mw_version=GC/2.6 cflags=msl
+Matching game/gmending2d.c
+Matching game/gmclearchecker.c
+Matching game/gmchecklist.c
+Matching game/gmairrideobjective.c
+Matching game/gmcityobjective.c
+Matching game/gmendingcity.c
+Matching game/gmviconfigure.c
+Matching game/gmlanmenu.c
+Matching game/gmsboard.c
+Matching lib/arith.c mw_version=GC/2.6 cflags=runtime
+Matching lib/bsearch.c mw_version=GC/2.6 cflags=runtime
+Matching lib/buffer_io.c mw_version=GC/2.6 cflags=msl
+Matching lib/critical_regions.gamecube.c mw_version=GC/2.6 cflags=runtime
+Matching lib/ctype.c mw_version=GC/2.6 cflags=runtime
+Matching lib/errno.c mw_version=GC/2.6 cflags=runtime
+Matching lib/locale.c mw_version=GC/2.6 cflags=runtime
+Matching lib/direct_io.c mw_version=GC/2.6 cflags=msl
+Matching lib/file_io.c mw_version=GC/2.6 cflags=runtime
+Matching lib/FILE_POS.c mw_version=GC/2.6 cflags=msl
+Matching lib/mbstring.c mw_version=GC/2.6 cflags=runtime
+Matching lib/mem.c mw_version=GC/2.6 cflags=runtime
+Matching lib/mem_funcs.c mw_version=GC/2.6 cflags=runtime
+Matching lib/__stdio_atexit__sinit_AILoader_cpp.c mw_version=GC/2.6 cflags=runtime
+Matching lib/printf.c mw_version=GC/2.6 cflags=msl
+Matching lib/scanf.c mw_version=GC/2.6 cflags=msl
+Matching lib/signal.c mw_version=GC/2.6 cflags=runtime
+Matching lib/string.c mw_version=GC/2.6 cflags=runtime
+Matching game/lbnextjoint.c
+Matching game/lbmobjflags.c
+Matching game/lbairride.c
+Matching game/lblight.c
+Matching lib/strtold.c mw_version=GC/2.6 cflags=msl
+Matching lib/float.c mw_version=GC/2.6 cflags=msl
+Matching lib/strtoul.c mw_version=GC/2.6 cflags=msl
+Matching lib/uart_console_io_gcn.c mw_version=GC/2.6 cflags=runtime
+Matching lib/fwide.c mw_version=GC/2.6 cflags=msl
+Matching lib/e_acos.c mw_version=GC/2.6 cflags=msl
+Matching lib/e_asin.c mw_version=GC/2.6 cflags=msl
+Matching lib/e_atan2.c mw_version=GC/2.6 cflags=msl
+Matching lib/e_exp.c mw_version=GC/2.6 cflags=msl
+Matching lib/e_fmod.c mw_version=GC/2.6 cflags=msl
+Matching lib/e_log.c mw_version=GC/2.6 cflags=msl
+Matching lib/e_log10.c mw_version=GC/2.6 cflags=msl
+Matching game/lbmemory.c
+Matching game/lbheap.c
+Matching game/lbfile.c
+Matching game/lbarchive.c
+Matching game/lbdvdcheck.c
+Matching game/lbaudio.c
+Matching game/lbarq.c
+Matching game/padalarm.c
+Matching game/lbvector.c
+Matching game/lbfade.c
+Matching game/lbcamera.c
+Matching game/lbcommand.c
+Matching game/lbcolanimcmd.c
+Matching game/lbcolanim.c
+Matching game/lbspline.c
+Matching game/lbquake.c
+Matching lib/e_pow.c mw_version=GC/2.6 cflags=msl
+Matching lib/e_rem_pio2.c mw_version=GC/2.6 cflags=msl
+Matching lib/k_cos.c mw_version=GC/2.6 cflags=msl
+Matching lib/k_rem_pio2.c mw_version=GC/2.6 cflags=msl
+Matching lib/k_sin.c mw_version=GC/2.6 cflags=msl
+Matching lib/k_tan.c mw_version=GC/2.6 cflags=msl
+Matching lib/s_atan.c mw_version=GC/2.6 cflags=msl
+Matching lib/s_ceil.c mw_version=GC/2.6 cflags=msl
+Matching lib/s_copysign.c mw_version=GC/2.6 cflags=msl
+Matching lib/s_cos.c mw_version=GC/2.6 cflags=msl
+Matching lib/s_floor.c mw_version=GC/2.6 cflags=msl
+Matching lib/s_frexp.c mw_version=GC/2.6 cflags=msl
+Matching lib/s_ldexp.c mw_version=GC/2.6 cflags=msl
+Matching lib/s_modf.c mw_version=GC/2.6 cflags=msl
+Matching lib/s_sin.c mw_version=GC/2.6 cflags=msl
+Matching lib/s_tan.c mw_version=GC/2.6 cflags=msl
+Matching lib/w_acos.c mw_version=GC/2.6 cflags=msl
+Matching lib/w_asin.c mw_version=GC/2.6 cflags=msl
+Matching lib/w_atan2.c mw_version=GC/2.6 cflags=msl
+Matching lib/w_exp.c mw_version=GC/2.6 cflags=msl
+Matching lib/w_fmod.c mw_version=GC/2.6 cflags=msl
+Matching lib/w_log.c mw_version=GC/2.6 cflags=msl
+Matching lib/w_log10.c mw_version=GC/2.6 cflags=msl
+Matching lib/w_pow.c mw_version=GC/2.6 cflags=msl
+Matching lib/math_ppc.c mw_version=GC/1.3.2
+Matching lib/extras.c mw_version=GC/2.6 cflags=runtime
+Matching lib/TRKNubMainLoop.c mw_version=GC/1.3.2 cflags=trk
+Matching lib/nubevent.c mw_version=GC/1.3.2 cflags=trk
+Matching lib/nubinit.c mw_version=GC/1.3.2 cflags=trk
+Matching lib/msg.c mw_version=GC/1.3.2 cflags=trk
+Matching lib/msgbuf.c mw_version=GC/1.3.2 cflags=trk
+Matching game/lbanim.c
+Matching game/lbkdtree.c
+Matching game/lbbox.c
+Matching game/lbkdcoll.c
+Matching game/lbkdcollkind.c
+Matching game/lbrumble.c
+Matching game/lbbgflash.c
+Matching game/lbcblist.c
+Matching game/lbdvdpreload.c
+Matching game/lbdvdfree.c
+Matching game/lbdvd.c
+Matching game/lbdvderror.c
+Matching game/lberrortext.c
+Matching game/lbneterror.c
+Matching game/lbhvqm.c
+Matching game/lbmemcard.c
+Matching game/lbarealight.c
+Matching game/lbarealightuser.c
+Matching game/lbarealightglobal.c
+Matching game/lbarealightsphere.c
+Matching game/lbarealightline.c
+Matching game/lbarealightzone.c
+Matching game/lbshadow.c
+Matching game/lbnet.c
+Matching game/dbinit.c
+Matching game/dbcrash.c
+Matching game/dbdraw.c
+Matching game/dbdbgmenu.c
+Matching game/dbindexmenu.c
+Matching game/dbrider.c
+Matching game/dbmachine.c
+Matching game/dbitem.c
+Matching game/dbhit.c
+Matching game/dbhitcoll.c
+Matching game/dbenemy.c
+Matching game/dbweapon.c
+Matching game/dbaudio.c
+Matching game/dbposition.c
+Matching game/dbscreenshot.c
+Matching game/fn_8008AA08.c
+Matching game/dbcamera.c
+Matching lib/serpoll.c mw_version=GC/1.3.2 cflags=trk_sdata
+Matching lib/usr_put.c mw_version=GC/1.3.2 cflags=trk
+Matching lib/dispatch.c mw_version=GC/1.3.2 cflags=trk
+Matching lib/msghndlr.c mw_version=GC/1.3.2 cflags=trk
+Matching lib/support.c mw_version=GC/1.3.2 cflags=trk
+Matching lib/mutex_TRK.c mw_version=GC/1.3.2 cflags=trk
+Matching lib/notify.c mw_version=GC/1.3.2 cflags=trk
+Matching lib/flush_cache.c mw_version=GC/1.3.2 cflags=trk
+Matching lib/mem_TRK.c mw_version=GC/1.3.2 cflags=trk
+Matching lib/targimpl.c mw_version=GC/1.3.2 cflags=trk
+Matching lib/targsupp.c mw_version=GC/1.3.2
+Matching lib/mpc_7xx_603e.c mw_version=GC/1.3.2
+Matching lib/dolphin_trk.c mw_version=GC/1.3.2 cflags=trk
+Matching lib/TRK_main.c mw_version=GC/1.3.2 cflags=trk
+Matching lib/dolphin_trk_glue.c mw_version=GC/1.3.2 cflags=trk
+Matching game/dbeffect.c
+Matching game/dbcpu.c
+Matching game/dbrandseed.c
+Matching game/dbmap.c
+Matching game/dbkdtree.c
+Matching game/dbmapcoll.c cflags=noauto
+Matching game/dbmapspline.c
+Matching game/dbmapbox.c
+Matching game/dbmapzone.c
+Matching game/dbmaprough.c
+Matching game/dbmapposition.c
+Matching game/dbmapmpcoll.c
+Matching game/dbmapdispbbox.c
+Matching game/dbmapgravity.c
+Matching game/dbmaprail.c
+Matching game/dbmapdraw.c
+Matching game/dbgroundlightget.c
+Matching game/tu_800A98DC.c
+Matching game/dbmapdead.c
+Matching game/dbmapinfo.c
+Matching game/dbground.c
+Matching game/dbgroundlight.c
+Matching game/dbmaparealight.c
+Matching game/dbgroundrangeroute.c
+Matching game/textlib.c
+Matching game/dbmenu.c
+Matching game/dbsmmenu.c
+Matching game/dbtopmenu.c
+Matching game/smsoundtest.c
+Matching game/dbrumbletest.c
+Matching game/dbmovietest.c
+Matching game/dbmemcardtest.c
+Matching lib/TRKTargetContinue.c mw_version=GC/1.3.2 cflags=trk
+Matching lib/target_options.c mw_version=GC/1.3.2 cflags=trk
+Matching lib/mslsupp.c mw_version=GC/1.3.2 cflags=trk
+Matching lib/UDP_Stubs.c mw_version=GC/1.3.2 cflags=trk
+Matching lib/ddh/main.c mw_version=GC/1.3.2 cflags=trk_sdata
+Matching lib/CircleBuffer.c mw_version=GC/1.3.2 cflags=trk
+Matching lib/gdev/main.c mw_version=GC/1.3.2 cflags=trk_sdata
+Matching lib/MWTRACE.c mw_version=GC/1.3.2 cflags=trk
+Matching lib/MWCriticalSection_gc.c mw_version=GC/1.3.2
+Matching lib/PPCArch.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/db.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/dsp.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/dsp_debug.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/dsp_task.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/dvdlow.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/dvdfs.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/dvd.c mw_version=GC/1.2.5n cflags=sdk
+Matching game/dbendingtest.c
+Matching game/dblantest.c
+Matching game/dbsynctest.c
+Matching game/cmfixed.c
+Matching game/cmfollow.c
+Matching game/camera.c
+Matching game/cmlib.c
+Matching lib/dvdqueue.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/dvderror.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/dvdidutils.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/dvdFatal.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/fstload.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/GXInit.c mw_version=GC/1.2.5n cflags=sdk_nopeep
+Matching lib/GXFifo.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/GXAttr.c mw_version=GC/1.2.5n cflags=sdk
+Matching game/cmcommon.c
+Matching game/cmsubjective.c
+Matching game/cmobjective.c
+Matching game/cmreplay.c
+Matching lib/GXMisc.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/GXGeometry.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/GXFrameBuf.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/GXLight.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/GXTexture.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/GXBump.c mw_version=GC/1.2.5n cflags=sdk
+Matching game/cmanimation.c
+Matching game/cmjump.c
+Matching game/cmgondola.c
+Matching game/cmcannon.c
+Matching game/cmonfoot.c
+Matching game/cmrail.c
+Matching game/cmeyehits.c
+Matching game/cmfalldeath.c
+Matching game/ground.c
+Matching game/grdata.c
+Matching game/grlib.c
+Matching lib/GXTev.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/GXPixel.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/GXDraw.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/GXStubs.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/GXDisplayList.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/GXTransform.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/GXPerf.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/mtx.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/mtxvec.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/mtx44.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/vec.c mw_version=GC/1.2.5n cflags=sdk
+Matching game/grlib2.c
+Matching game/grlight.c
+Matching game/grcoll.c
+Matching game/grdraw.c
+Matching game/grparts.c
+Matching game/grcommon.c
+Matching lib/OS.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/OSAlarm.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/OSAlloc.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/OSArena.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/OSAudioSystem.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/OSCache.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/OSContext.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/OSError.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/OSFatal.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/OSFont.c mw_version=GC/1.2.5n cflags=sdk
+Matching game/granim.c
+Matching game/grfog.c
+Matching game/grfogfade.c
+Matching game/grrough.c
+Matching game/grmodel.c
+Matching game/grzone.c
+Matching game/grzonecover.c
+Matching game/grkdtree.c
+Matching game/grspline.c
+Matching game/grcoursespline.c
+Matching game/grrangespline.c
+Matching game/grnullpos.c
+Matching lib/OSInterrupt.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/__OSModuleInit.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/OSMessage.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/OSMemory.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/OSMutex.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/OSReboot.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/OSReset.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/OSResetSW.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/OSRtc.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/OSSync.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/OSThread.c mw_version=GC/1.2.5n cflags=sdk
+Matching game/grdispbbox.c
+Matching game/grdispbboxvis.c
+Matching game/grgravity.c
+Matching game/grairflow.c
+Matching game/grconveyer.c
+Matching game/tu_804A4E20.c
+Matching game/grswitch.c
+Matching game/grrail.c
+Matching game/graudio.c
+Matching game/grboxgenerator.c
+Matching lib/OSTime.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/__ppc_eabi_init.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/__start.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/Padclamp.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/pad.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/vi.c mw_version=GC/1.2.5n cflags=sdk
+Matching game/grcityitemspawn.c
+Matching game/greventgenerator.c
+Matching game/grglobaldead.c
+Matching game/grpointstrike.c
+Matching game/grairglider.c
+Matching game/grfade.c
+Matching game/grarealight.c
+Matching game/grzgene.c
+Matching game/gryaku.c
+Matching game/gryakuanim.c
+Matching game/gryakuanimcoll.c
+Matching game/gryakugx.c
+Matching game/gryakueffect.c
+Matching game/gryakuparts.c
+Matching game/gryakuanchor.c
+Matching game/gryakuaudio.c
+Matching game/gryakulib.c
+Matching game/gryakudata.c
+Matching game/gryakucoll.c
+Matching game/gryakudamage.c
+Matching game/gryakucommon.c
+Matching game/gryakuscript.c
+Matching game/gryakusetup.c
+Matching game/tu_800F9210.c
+Matching game/tu_800F9364.c
+Matching game/tu_800F9538.c
+Matching game/tu_800F970C.c
+Matching game/tu_800F98E0.c
+Matching game/tu_800F9A60.c
+Matching game/tu_800F9BE0.c
+Matching game/tu_800F9CB0.c
+Matching game/gryakudownforcezone.c
+Matching game/gryakucatchzone.c
+Matching game/tu_800FA610.c
+Matching game/gryakucontactzone.c
+Matching game/gryakurecoveryzone.c
+Matching game/gryakurotjumphill.c
+Matching lib/ai.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/ar.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/arq.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/CARDBios.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/CARDUnlock.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/CARDRdwr.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/CARDBlock.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/CARDDir.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/CARDCheck.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/CARDMount.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/CARDFormat.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/CARDOpen.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/CARDCreate.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/CARDRead.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/CARDWrite.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/CARDDelete.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/CARDStat.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/CARDRename.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/SIBios.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/SISamplingRate.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/EXIBios.c mw_version=GC/1.2.5n cflags=sdk_nosched
+Matching lib/EXIUart.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/AX.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/AXAlloc.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/AXAux.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/AXCL.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/AXOut.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/AXSPB.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/AXVPB.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/AXComp.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/DSPCode.c mw_version=GC/1.2.5n cflags=sdk
+Matching game/gryakubreakdoor.c
+Matching game/gryakuinvisibleball.c
+Matching game/gryakurisingcube.c
+Matching game/gryakugondola.c
+Matching game/gryakucannon.c
+Matching game/gryakupushoutwall.c
+Matching lib/AXProf.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/reverb_hi.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/reverb_std.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/chorus.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/delay.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/axfx.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/mix.c mw_version=GC/1.2.5n cflags=sdk
+Matching lib/AmcExi2Stubs.c mw_version=GC/1.2.5n
+Matching lib/DebuggerDriver.c mw_version=GC/1.2.5n
+Matching lib/Hu_IsStub.c mw_version=GC/1.2.5n
+Matching lib/dobj.c mw_version=GC/1.3.2
+Matching lib/tobj.c mw_version=GC/1.3.2
+Matching lib/state.c
+Matching lib/tev.c
+Matching game/gryakulighttunnel.c
+Matching game/gryakupillar.c
+Matching game/tu_801012C8.c
+Matching game/gryakubreakrock.c
+Matching game/gryakubreakhouse.c
+Matching game/gryakuanimfloor.c
+Matching game/gryakuswingfloor.c
+Matching game/gryakubreakcoral.c
+Matching game/gryakubreakicicle.c
+Matching game/gryakubreakcommon.c
+Matching game/gryakutimedgate.c
+Matching game/gryakulasergate.c
+Matching game/gryakubreakfloor.c
+Matching game/gryakuenemymover.c
+Matching game/tu_804A6EE0.c
+Matching game/gryakubreakfan.c
+Matching game/gryakubreakcoll.c
+Matching game/gryakubreakhpcoll.c
+Matching game/gryakupointpanel.c
+Matching game/gryakupointtarget.c
+Matching game/gryakutimedmotion.c
+Matching game/tu_8010A450.c
+Matching game/gryakustationfire.c
+Matching game/gryakusecretchamber.c
+Matching game/gryakuufo.c
+Matching game/gryakulighthouse.c
+Matching game/gryakuwhispywoods.c
+Matching game/grplants1.c
+Matching game/grheat2.c
+Matching game/grdesert1.c
+Matching game/grcheck2.c
+Matching game/grvalley2.c
+Matching game/grmachine2.c
+Matching game/grspace2.c
+Matching game/grsky2.c
+Matching game/grice1.c
+Matching game/grcity1.c
+Matching game/grzeroyon1.c
+Matching game/grzeroyon3.c
+Matching game/grzeroyon4.c
+Matching game/grzeroyon5.c
+Matching game/grpasture1.c
+Matching game/grcolosseum1.c
+Matching game/grcolosseum3.c
+Matching game/grcolosseum5.c
+Matching game/grjump1.c
+Matching game/grjump2.c
+Matching game/grjump3.c
+Matching game/grdedede1.c
+Matching game/grdummy.c
+Matching game/grtest.c
+Matching game/grtest6.c
+Matching game/grtest7.c
+Matching game/grsimple.c
+Matching game/grsimple2.c
+Matching game/greventdynablade.c
+Matching game/greventtac.c
+Matching game/greventmeteor.c
+Matching game/greventrunamok.c
+Matching game/greventrestorationarea.c
+Matching game/greventrock.c
+Matching game/greventstationfire.c
+Matching game/greventsecretchamber.c
+Matching game/greventdensefog.c
+Matching game/greventufo.c
+Matching game/greventfakeitems.c
+Matching game/greventsameitems.c
+Matching game/greventrubberyitems.c
+Matching game/greventformation.c
+Matching game/greventlighthouse.c
+Matching game/ifwork.c
+Matching game/iflib.c
+Matching game/ifcamera.c
+Matching lib/mobj.c mw_version=GC/1.3.2
+Matching lib/aobj.c
+Matching lib/lobj.c
+Matching lib/cobj.c
+Matching game/ifeventtext.c
+Matching game/ifcitystats.c
+Matching game/ifboost.c
+Matching game/ifspeed.c
+Matching game/iftimer.c
+Matching game/ifability.c
+Matching game/ifabilityefx.c
+Matching game/ifranking.c
+Matching game/iflapcount.c
+Matching game/ifracerecord.c
+Matching game/iflaprec.c
+Matching game/ifwrongway.c
+Matching game/ifwarningfall.c
+Matching game/ifreadygo.c
+Matching game/iffinallap.c
+Matching game/ifround.c
+Matching game/ifcourselinemap.c
+Matching game/ifcourselinemapcreate.c
+Matching game/ifminimapdot.c
+Matching game/ifmmapstart.c
+Matching game/ifhp.c
+Matching game/ifplynum.c
+Matching game/ifplyicon.c
+Matching game/ifenemyability.c
+Matching game/ifboxct.c
+Matching game/ifwarpstarct.c
+Matching game/ifkeylever.c
+Matching game/ifkeybom.c
+Matching game/ifkeypla.c
+Matching game/ifboostcut.c
+Matching game/ifboostbreak.c
+Matching game/ifwalkkby.c
+Matching game/ifcitymap.c
+Matching game/ifcitymapevent.c
+Matching game/ifmap.c
+Matching game/ifmapbase.c
+Matching game/ifframe.c
+Matching game/ifgpos.c
+Matching game/ifplyviewpos.c
+Matching game/ifplynm.c
+Matching game/ifmapbase4.c
+Matching game/ifmapkirby4.c
+Matching game/ifigetct.c
+Matching game/ifeventct.c
+Matching game/ifeventmarkct.c
+Matching game/ifpause.c
+Matching game/ifpausect.c
+Matching game/ifpausepmct.c
+Matching lib/fobj.c
+Matching lib/pobj.c
+Matching lib/jobj.c
+Matching game/ifpausegaugect.c
+Matching game/ifresultfree.c
+Matching game/ifreplay.c
+Matching game/ifresulttimescore.c
+Matching game/ifresulttimenew.c
+Matching game/ifcpgoal.c
+Matching game/ifdamage.c
+Matching game/iflegendarypieces.c
+Matching game/ifheight.c
+Matching game/ifwidth.c
+Matching game/ifdistance.c
+Matching game/ifsticon.c
+Matching game/ifscorept.c
+Matching game/ifscoreps.c
+Matching game/ifscorehj.c
+Matching game/ifscoreag.c
+Matching game/iflappt.c
+Matching game/iflapten.c
+Matching game/ifdmicon.c
+Matching game/ifsafe.c
+Matching game/ifout.c
+Matching game/ifretire.c
+Matching game/ifsignalgo.c
+Matching game/mnlib.c
+Matching game/mndata.c
+Matching game/mnbestrap.c
+Matching game/mncobj.c
+Matching game/mnlobj.c
+Matching game/mnsistext.c
+Matching lib/displayfunc.c
+Matching lib/initialize.c
+Matching lib/video.c
+Matching lib/controller.c
+Matching game/mnbg.c
+Matching game/mnpanel.c
+Matching game/mnmoviepanel.c
+Matching game/mndvd.c
+Matching game/mncursor.c
+Matching game/mncursorpos.c
+Matching game/mncursor1.c
+Matching game/mnmark.c
+Matching game/mnmodemark.c
+Matching game/mnopmovcursor.c
+Matching game/mnopdelpanel.c
+Matching game/mnopdelcursor.c
+Matching game/mnopdelwin.c
+Matching game/mnoprumpanel.c
+Matching game/mnoprumcont.c
+Matching game/mnoprumnocon.c
+Matching game/mnoprumonoff.c
+Matching game/mnopsndpanel.c
+Matching game/mnopsndcursor0.c
+Matching game/mnopsndframe.c
+Matching game/mnopsndcursor1.c
+Matching game/mnopsndcursor2.c
+Matching game/mnopsndcursor3.c
+Matching game/mnselmapbg.c
+Matching game/mnselmapframe.c
+Matching game/mnselmapcursor.c
+Matching game/mnselmappanorama.c
+Matching game/mnselmapselcursor.c
+Matching game/mnselmappos.c
+Matching game/mnselmapscore.c
+Matching game/mnselmapbgm2d.c
+Matching game/mnselmapframem2d.c
+Matching game/mnselmappanoramam2d.c
+Matching game/mnselmapposm2d.c
+Matching game/mnselmapcursorm2d.c
+Matching game/mnselmapselcursorm2d.c
+Matching game/mnselmapscorem2d.c
+Matching game/mnselplybg.c
+Matching game/mnselplypanel.c
+Matching game/mnselplyrule.c
+Matching game/mnselplyscore.c
+Matching game/mnselplyboard.c
+Matching game/mnselplycpos.c
+Matching game/mnselplycursor0.c
+Matching game/mnselplyipos.c
+Matching game/mnselplysicon.c
+Matching game/mnselplysicon2.c
+Matching game/mnselplyhandi.c
+Matching game/mnselplycursor1.c
+Matching game/mnselplycursor2.c
+Matching game/mnselplycursor3.c
+Matching game/mnselplycursor5.c
+Matching game/mnselplywin.c
+Matching game/mnselplypstart.c
+Matching game/mnselplyentry.c
+Matching game/mnselplycursor6.c
+Matching game/mnselplyhnum.c
+Matching game/mnselplyabtn.c
+Matching game/mnselplybgm2d.c
+Matching game/mnselplypanelm2d.c
+Matching game/mnselplypstartm2d.c
+Matching game/mnselplyscorem2d.c
+Matching game/mnselplyposm2d.c
+Matching game/mnselplycursor0m2d.c
+Matching game/mnselplyboardm2d.c
+Matching game/mnselplyentrym2d.c
+Matching game/mnselplyweightm2d.c
+Matching game/mnselplycplvm2d.c
+Matching game/mnselplyspecialm2d.c
+Matching game/mnselplywinm2d.c
+Matching game/mnselplypmarkm2d.c
+Matching game/mnselplyhandim2d.c
+Matching game/mnselplycursor1m2d.c
+Matching game/mnselplystarm2d.c
+Matching game/mnselplystartypem2d.c
+Matching game/mnselplywin2m2d.c
+Matching game/mnselplypmark2m2d.c
+Matching game/mnselplyabtnm2d.c
+Matching game/mnselplybgct.c
+Matching game/mnselplypanelct.c
+Matching game/mnselplyrulect.c
+Matching game/mnselplyscorect.c
+Matching game/mnselplyboardct.c
+Matching game/mnselplycposct.c
+Matching game/mnselplycursor0ct.c
+Matching game/mnselplyiposct.c
+Matching game/mnselplysiconct.c
+Matching game/mnselplysicon2ct.c
+Matching game/mnselplyhandict.c
+Matching game/mnselplycursor1ct.c
+Matching game/mnselplycursor2ct.c
+Matching game/mnselplycursor3ct.c
+Matching game/mnselplycursor5ct.c
+Matching game/mnselplywinct.c
+Matching game/mnselplypstartct.c
+Matching game/mnselplyentryct.c
+Matching game/mnselplycursor6ct.c
+Matching game/mnselplyhnumct.c
+Matching game/mnselplyabtnct.c
+Matching game/mnradarctbg.c
+Matching game/mnradarctpos.c
+Matching game/mnradarctframe.c
+Matching game/mnradarctplynm.c
+Matching game/mnradarctloading.c
+Matching game/mnradarcticon.c
+Matching game/mnradarctgauge.c
+Matching game/mnloading.c
+Matching game/mnloadingcourse.c
+Matching game/mnloadingstadiumload.c
+Matching game/mnselstadiumbg.c
+Matching game/mnselstadiumwindow.c
+Matching game/mnselstadiumrows.c
+Matching game/mnselstadiumcursor.c
+Matching game/mnselstadiumpos.c
+Matching game/mnselstadiumnew.c
+Matching game/mnselstadiumscroll.c
+Matching game/mnselstadiumsicon.c
+Matching game/mnselstadiumkicon.c
+Matching game/mnresultbg.c
+Matching game/mnresultmap.c
+Matching game/mnresultboard.c
+Matching game/mnresultplynum.c
+Matching game/mnresultretire.c
+Matching game/mnresultready.c
+Matching game/mnresultrpos.c
+Matching game/mnresultrank.c
+Matching game/mnresultsicon.c
+Matching game/mnresultkicon.c
+Matching game/mnresultallrank.c
+Matching game/mnresultsiconbig.c
+Matching game/mnresultbg2.c
+Matching game/mnresultmap2.c
+Matching game/mnresultboard2.c
+Matching game/mnresultplynum2.c
+Matching game/mnresultpos2.c
+Matching game/mnresultretire2.c
+Matching game/mnresultready2.c
+Matching game/mnresultrpos2.c
+Matching game/mnresultrank2.c
+Matching game/mnresultsicon2.c
+Matching game/mnresultkicon2.c
+Matching game/mnresultallrank2.c
+Matching game/mnresultsiconbig2.c
+Matching game/mnresult4bg.c
+Matching game/mnresultmap4.c
+Matching game/mnresult4board.c
+Matching game/mnresultpos4.c
+Matching game/mnresultready4.c
+Matching game/mnresultrank4.c
+Matching game/mnresultsicon4.c
+Matching game/mnresultkicon4.c
+Matching game/mnresultna4.c
+Matching game/mnresultretire4.c
+Matching game/mnresultsiconbig4.c
+Matching game/mnresultbgm2d.c
+Matching game/mnresultmapm2d.c
+Matching game/mnresultboardm2d.c
+Matching game/mnresultposm2d.c
+Matching game/mnresultrankbasem2d.c
+Matching game/mnresultrankm2d.c
+Matching game/mnresultstarm2d.c
+Matching game/mnresultbgct.c
+Matching game/mnresultframect.c
+Matching game/mnresultframe2ct.c
+Matching game/mnresultframe4ct.c
+Matching game/mnresultrposct.c
+Matching lib/rumble.c
+Matching lib/spline.c
+Matching lib/sysdolphin/baselib/mtx.c
+Matching lib/util.c
+Matching lib/objalloc.c
+Matching lib/robj.c
+Matching lib/id.c
+Matching lib/class.c mw_version=GC/1.3.2
+Matching lib/hash.c mw_version=GC/1.3.2
+Matching lib/hvqm4dec.c mw_version=GC/1.3.2 cflags=nosdata
+Matching lib/net/eth.c mw_version=GC/1.2.5n cflags=eth
+Matching lib/net/ethsec.c mw_version=GC/1.2.5n cflags=eth
+Matching lib/net/md5.c mw_version=GC/1.2.5n cflags=eth
+Matching lib/net/base64.c mw_version=GC/1.2.5n cflags=eth
+Matching lib/texp.c
+Matching lib/texpdag.c
+Matching lib/hsd_3924.c mw_version=GC/1.3.2
+Matching lib/debug.c mw_version=GC/1.3.2
+Matching lib/gobjproc.c mw_version=GC/1.3.2
+Matching lib/gobjplink.c mw_version=GC/1.3.2
+Matching lib/gobjgxlink.c mw_version=GC/1.3.2
+Matching lib/gobjobject.c mw_version=GC/1.3.2
+Matching lib/gobjuserdata.c mw_version=GC/1.3.2
+Matching lib/gobj.c mw_version=GC/1.3.2
+Matching lib/hsd_3910.c mw_version=GC/1.3.2
+Matching lib/gobjinit.c mw_version=GC/1.3.2
+Matching lib/devcom.c mw_version=GC/1.3.2
+Matching lib/sobjlib.c mw_version=GC/1.3.2
+Matching lib/sislib.c mw_version=GC/1.3.2
+Matching lib/hsd_3A64.c mw_version=GC/1.3.2
+Matching lib/hsd_3A76.c mw_version=GC/1.3.2
+Matching lib/sislib_font.c mw_version=GC/1.3.2
+Matching game/mnresulttitlect.c
+Matching game/mndialoguebg.c
+Matching game/mndialoguecursor.c
+Matching game/mnsis.c
+Matching game/mnclearchecker.c
+Matching game/mnmemicon.c
+Matching game/mnprogressive.c
+Matching game/mnlanbg.c
+Matching game/mnlannumber.c
+Matching game/mnlandialogue.c
+Matching game/mnlanwait.c
+Matching game/mnlanselect.c
+Matching game/mnlanairride.c
+Matching game/mnlancity.c
+Matching game/mnlantime.c
+Matching game/mnbestrapbg.c
+Matching game/mnsisbestrap.c
+Matching game/rdlight.c
+Matching game/rdgobj.c
+Matching game/rdmachine.c
+Matching game/rdanim.c
+Matching game/rdwait.c
+Matching game/rdboard.c
+Matching game/rdboardend.c
+Matching game/rdrun.c
+Matching game/rdfly.c
+Matching game/rdpitch.c
+Matching game/rdacceln.c
+Matching game/rdaccelf.c
+Matching game/rdrebound.c
+Matching game/rdlanding.c
+Matching game/rddrop.c
+Matching game/rdpushforward.c
+Matching game/rdfalldeath.c
+Matching game/rdrebirth.c
+Matching game/rddamage.c
+Matching game/rddamageice.c
+Matching game/rddamagespin.c
+Matching game/rdsleep.c
+Matching game/rdsleepend.c
+Matching game/rdfreemove.c
+Matching game/rdselect.c
+Matching game/rddeathreturn.c
+Matching game/rdmove.c
+Matching game/rdgetofffalldeath.c
+Matching game/rdgetofffalldeathwait.c
+Matching game/rdgetoffdamage.c
+Matching game/rdgetoffdamagefall.c
+Matching game/rdgetoffdamageice.c
+Matching game/rdgetoffdamagespin.c
+Matching game/rdgetoffdownwait.c
+Matching game/rdgetoffdownbound.c
+Matching game/rdgetoffdownmove.c
+Matching game/rdkirby.c
+Matching game/rdkirbyready.c
+Matching game/rdkirbyreadypush.c
+Matching game/rdkirbydraw.c
+Matching game/rdkirbyhold.c
+Matching game/rdkirbyspit.c
+Matching game/rdkirbyswallow.c
+Matching game/rdkirbycpsleepend.c
+Matching game/rdkirbybombrun.c
+Matching game/rdkirbycopyplasma.c
+Matching game/rdkirbyplasmacharge.c
+Matching game/rdkirbycopytornado.c
+Matching game/rdkirbytornadospinstart.c
+Matching game/rdkirbytornadospin.c
+Matching game/rdkirbytornadospinend.c
+Matching game/rdkirbycopywing.c
+Matching game/rdkirbywingpitchdown.c
+Matching game/rdkirbycrackerrun.c
+Matching game/rdkirbycrackerpush.c
+Matching game/rdkirbygordorun.c
+Matching game/rdkirbywksleepstart.c
+Matching game/rdkirbywksleep.c
+Matching game/rdkirbywksleepend.c
+Matching game/rdkirbygetoff.c
+Matching game/rdkirbygeton.c
+Matching game/rdkirbywkrebirth.c
+Matching game/rdkirbywait.c
+Matching game/rdkirbyfall.c
+Matching game/rdkirbywaterwait.c
+Matching game/rdkirbydownstand.c
+Matching game/rdkirbyvisualscene.c
+Matching game/rddedede.c
+Matching game/rddededeready.c
+Matching game/rddededereadypush.c
+Matching game/rdmetaknight.c
+Matching game/rdmetaknightreadypush.c
+Matching game/vcfreemove.c
+Matching game/vcwaitcrash.c
+Matching game/vcwaitvanish.c
+Matching game/vcready.c
+Matching game/vcairflowtrail.c
+Matching game/vcstarmove.c
+Matching game/vcstarrunpush.c
+Matching game/vcstarbreakdown.c
+Matching game/vcstarsuperjump.c
+Matching game/vcwheelrun.c
+Matching game/vcwheeldrop.c
+Matching game/vcwheelsuperjump.c
+Matching game/vcwheelbreakdown.c
+Matching game/enemy.c
+Matching game/embroom.c
+Matching game/embront.c
+Matching game/emscarfy.c
+Matching game/emsword.c
+Matching game/emcappy.c
+Matching game/emcappyhat.c
+Matching game/emwheelie.c
+Matching game/emnoddy.c
+Matching game/emchilly.c
+Matching game/emflappy.c
+Matching game/emplasma.c
+Matching game/emgordo.c
+Matching game/embombbone.c
+Matching game/empichicri.c
+Matching game/emdayl.c
+Matching game/emshaturn.c
+Matching game/emwalky.c
+Matching game/emdeetruck.c
+Matching game/emyakugordo.c
+Matching game/emdee.c
+Matching game/emvcldeetruck.c
+Matching game/emtac.c
+Matching game/emdyna.c
+Matching game/emmeteo.c
+Matching game/weapon.c
+Matching game/wnspitsmall.c
+Matching game/wnspitlarge.c
+Matching game/wnspitability.c
+Matching game/wnfirebullet.c
+Matching game/wnfire.c
+Matching game/wnbomb.c
+Matching game/wnplasmashot.c
+Matching game/wnplasmashot3.c
+Matching game/wnplasmashot4.c
+Matching game/wnplasmashot5.c
+Matching game/wnneedle.c
+Matching game/wnice.c
+Matching game/wncracker.c
+Matching game/wntimebomb.c
+Matching game/wngordo.c
+Matching game/effect.c
+Matching game/efcontrol.c
+Matching game/item.c
+Matching game/itattach.c
+Matching game/itbox.c
+Matching game/itspeedup.c
+Matching game/itspeeddown.c
+Matching game/itmaxspeedup.c
+Matching game/itmaxspeeddown.c
+Matching game/itattackup.c
+Matching game/itattackdown.c
+Matching game/itdefenseup.c
+Matching game/itdefensedown.c
+Matching game/itturnup.c
+Matching game/itturndown.c
+Matching game/itflyup.c
+Matching game/itflydown.c
+Matching game/itchargeup.c
+Matching game/itchargedown.c
+Matching game/itweightup.c
+Matching game/itweightdown.c
+Matching game/itmaxhpup.c
+Matching game/itallup.c
+Matching game/itspeedupt.c
+Matching game/itspeeddownt.c
+Matching game/itattackupt.c
+Matching game/itdefenseupt.c
+Matching game/itchargeupt.c
+Matching game/itchargedownt.c
+Matching game/itmuteki.c
+Matching game/itbombcopy.c
+Matching game/itplasmacopy.c
+Matching game/ittornadocopy.c
+Matching game/itfirecopy.c
+Matching game/itmikecopy.c
+Matching game/itsleepcopy.c
+Matching game/itwheelcopy.c
+Matching game/itfreezecopy.c
+Matching game/itneedlecopy.c
+Matching game/itswordcopy.c
+Matching game/itwingcopy.c
+Matching game/ittomato.c
+Matching game/itdrink.c
+Matching game/itsoftcream.c
+Matching game/itonigiri.c
+Matching game/itniku.c
+Matching game/itcurry.c
+Matching game/itlamen.c
+Matching game/itomurice.c
+Matching game/ithamburger.c
+Matching game/itapple.c
+Matching game/itsushi.c
+Matching game/ittenpura.c
+Matching game/ithanabi.c
+Matching game/itmininado.c
+Matching game/ittikutakubomb.c
+Matching game/itgorusenbon.c
+Matching game/ithydraparts.c
+Matching game/itdragoonparts.c
+Matching game/simpleshadow.c
+Matching game/ending3d.c
+Matching game/ending2d.c
+Matching game/a2d_race2d.cpp cflags=cxx
+Matching game/a2d_gamemodeoperate.cpp cflags=cxx
+Matching game/a2d_gamemodenormal.cpp cflags=cxx
+Matching game/a2d_gamemodetuning.cpp cflags=cxx
+Matching game/a2d_gamemodedemo.cpp cflags=cxx
+Matching game/a2d_gamesession.cpp cflags=cxx
+Matching game/a2d_kirbyoperate.cpp cflags=cxx
+Matching game/a2d_kirby.cpp cflags=cxx
+Matching game/a2d_kirbymgr.cpp cflags=cxx
+Matching game/a2d_kirbyperform.cpp cflags=cxx
+Matching game/a2d_kirbynormal.cpp cflags=cxx
+Matching game/a2d_tuningcontrol.cpp cflags=cxx
+Matching game/a2d_cpu_kirby.cpp cflags=cxx
+Matching game/tu_802F18D8.cpp cflags=cxx
+Matching game/tu_802FE890.cpp cflags=cxx
+Matching game/tu_803065B8.cpp cflags=cxx
+Matching game/tu_80307644.cpp cflags=cxx
+Matching game/a2d_courseperform.cpp cflags=cxx
+Matching game/a2d_coursefactory.cpp cflags=cxx
+Matching game/a2d_course.cpp cflags=cxx
+Matching game/a2d_widgetcourse.cpp cflags=cxx
+Matching game/a2d_dashbord.cpp cflags=cxx
+Matching game/a2d_magmaplate.cpp cflags=cxx
+Matching game/a2d_lavabomb.cpp cflags=cxx
+Matching game/a2d_bg0000.cpp cflags=cxx
+Matching game/a2d_bg1000.cpp cflags=cxx
+Matching game/a2d_bg3000.cpp cflags=cxx
+Matching game/a2d_bg5000.cpp cflags=cxx
+Matching game/a2d_bg8000.cpp cflags=cxx
+Matching game/a2d_bga000.cpp cflags=cxx
+Matching game/a2d_toprideitem.cpp cflags=cxx
+Matching game/a2d_minemgr.cpp cflags=cxx
+Matching game/a2d_kirbysoundtuning.cpp cflags=cxx
+Matching game/a2d_effectvoice.cpp cflags=cxx
+Matching game/a2d_commicsign.cpp cflags=cxx
+Matching game/a2d_kirbydisp.cpp cflags=cxx
+Matching game/fl_pobjdesc.cpp cflags=cxx
+Matching game/fl_romfont.cpp cflags=cxx
+Matching game/a2d_rumblemgr.cpp cflags=cxx
+Matching game/a2d_sheettexmgr.cpp cflags=cxx
+Matching lib/net/IPOpt.c mw_version=GC/1.2.5n cflags=dsock
+Matching lib/net/IPIgmp.c mw_version=GC/1.2.5n cflags=dsock
+Matching lib/net/IPUuid.c mw_version=GC/1.2.5n cflags=dsock
+Matching lib/net/IPDhcp.c mw_version=GC/1.2.5n cflags=dsock
+Matching lib/net/IPZero.c mw_version=GC/1.2.5n cflags=dsock
+Matching lib/net/IPSocket.c mw_version=GC/1.2.5n cflags=dsock
+Matching game/mnresultallrankct.c
+Matching game/mnresultsiconct.c
+Matching game/mnresultkiconct.c
+Matching game/mnresultposct.c
+Matching game/mnresultwinnerct.c
+Matching game/mnresultboardct.c
+Matching game/mnresultboard2ct.c
+Matching game/mnresultboard4ct.c
+Matching game/mnresultrankct.c
+Matching game/mnresultreadyct.c
+Matching game/mnresultnact.c
+Matching game/mnresultretirect.c
+Matching game/mnresultsiconbigct.c
+Matching game/mnselrulebg.c
+Matching game/mnselrulepanel.c
+Matching game/mnselrulefpos.c
+Matching game/mnselruleframe.c
+Matching game/mnselruleframe2.c
+Matching game/mnselrulecpos.c
+Matching game/mnselrulecontents.c
+Matching game/mnselrulenum.c
+Matching game/mnselrulestadium.c
+Matching game/mnselrulecursor.c
+Matching game/mntitle.c
+Matching lib/net/IPFrag.c mw_version=GC/1.2.5n cflags=dsock
+Matching lib/net/IFFifo.c mw_version=GC/1.2.5n cflags=dsock
+Matching lib/net/IFRing.c mw_version=GC/1.2.5n cflags=dsock
+Matching lib/hsd_392A.c mw_version=GC/1.3.2
+Matching lib/hsd_393C.c mw_version=GC/1.3.2
+Matching lib/hsd_397E.c mw_version=GC/1.3.2
+Matching lib/hsd_3982.c mw_version=GC/1.3.2
+Matching game/mnmovie.c
+Matching game/rdcommon.c
+Matching game/rdkind.c
+Matching game/rdshadow.c
+Matching game/rdspring.c
+Matching game/rdcolanim.c
+Matching game/rdweapon.c
+Matching game/rdattack.c
+Matching game/rdpush.c
+Matching game/rdsleepstart.c
+Matching game/rdabilityweapon.c
+Matching game/rdkirbyreadypushstart.c
+Matching game/rdkirbyreadypushend.c
+Matching game/rdkirbyrun.c
+Matching game/rdkirbyrun2.c
+Matching game/rdkirbypushstart.c
+Matching game/rdkirbypush.c
+Matching game/rdkirbypushend.c
+Matching game/rdkirbypushforward.c
+Matching game/rdkirbyfly.c
+Matching game/rdkirbyacceln.c
+Matching game/rdkirbyaccelnend.c
+Matching game/rdkirbyaccelf.c
+Matching game/rdkirbyaccelfend.c
+Matching game/rdkirbyrebound.c
+Matching game/rdkirbylanding.c
+Matching game/rdkirbydrop.c
+Matching game/rdkirbyfalldeath.c
+Matching game/rdkirbyrebirth.c
+Matching game/rdkirbydrawstart.c
+Matching game/rdkirbydrawend.c
+Matching game/rdkirbyfireget.c
+Matching game/rdkirbywheelget.c
+Matching game/rdkirbycopysword.c
+Matching game/rdkirbyswordget.c
+Matching game/rdkirbyswordattack.c
+Matching game/rdkirbysitdown.c
+Matching game/rdkirbysleepget.c
+Matching game/rdkirbycpsleepstart.c
+Matching game/rdkirbycpsleep.c
+Matching game/rdkirbybombget.c
+Matching game/rdkirbycopybomb.c
+Matching game/rdkirbybombchargestart.c
+Matching game/rdkirbybombcharge.c
+Matching game/rdkirbybombthrow.c
+Matching game/rdkirbyplasmaget.c
+Matching game/rdkirbyplasmachargestart.c
+Matching game/rdkirbyplasmashoot.c
+Matching game/rdkirbyneedleget.c
+Matching game/rdkirbycopyneedle.c
+Matching game/rdkirbymikeget.c
+Matching game/rdkirbycpmikeloop.c
+Matching game/rdkirbycpmikeend.c
+Matching game/rdkirbyfreezeget.c
+Matching game/rdkirbytornadoget.c
+Matching game/rdkirbywingget.c
+Matching game/rdkirbywingpitchup.c
+Matching game/rdkirbycrackerget.c
+Matching game/rdkirbycrackerpushstart.c
+Matching game/rdkirbycrackerpushend.c
+Matching game/rdkirbytimebombget.c
+Matching game/rdkirbytimebombrun.c
+Matching game/rdkirbytimebombpushstart.c
+Matching game/rdkirbytimebombpush.c
+Matching game/rdkirbygordoget.c
+Matching game/rdkirbygordopushstart.c
+Matching game/rdkirbygordopush.c
+Matching game/rdkirbymininadoloop.c
+Matching game/rdkirbymininadostart.c
+Matching game/rdkirbymininadoend.c
+Matching game/rdkirbyquickspinturn.c
+Matching game/rdkirbyspinturn.c
+Matching game/rdkirbyspinturnend.c
+Matching game/rdkirbywklanding.c
+Matching game/rdkirbywalk.c
+Matching game/rdkirbyrunbrake.c
+Matching game/rdkirbyrunturn.c
+Matching game/rdkirbysquat.c
+Matching game/rdkirbyjump.c
+Matching game/rdkirbydash.c
+Matching game/rdkirbyswim.c
+Matching game/rdkirbyswimdash.c
+Matching game/rdkirbywkfly.c
+Matching game/rddededereadypushstart.c
+Matching game/rddededereadypushend.c
+Matching game/rddedederun.c
+Matching game/rddedederun2.c
+Matching game/rddededepushstart.c
+Matching game/rddededepush.c
+Matching game/rddededepushend.c
+Matching game/rddededepushforward.c
+Matching game/rddededefly.c
+Matching game/rddededeacceln.c
+Matching game/rddededeaccelnend.c
+Matching game/rddededeaccelf.c
+Matching game/rddededeaccelfend.c
+Matching game/rddedederebound.c
+Matching game/rddededelanding.c
+Matching game/rddedededrop.c
+Matching game/rddededefalldeath.c
+Matching game/rddedederebirth.c
+Matching game/rddededequickspinturn.c
+Matching game/rddededespinturn.c
+Matching game/rddededespinturnend.c
+Matching game/vcpreload.c
+Matching game/vccolanim.c
+Matching game/vchitlagshake.c
+Matching game/vcstat.c
+Matching game/vcblueimpulsemove.c
+Matching game/vcdamage.c
+Matching game/vcstarenvcoll.c
+Matching game/vcstarrunpushforward.c
+Matching game/vcwheel.c
+Matching game/vcwheelmove.c
+Matching game/vcwheelenvcoll.c
+Matching game/vcwheeleffect.c
+Matching game/vcwheelsound.c
+Matching game/emanim.c
+Matching game/emcolanim.c
+Matching game/emcamera.c
+Matching game/emgondola.c
+Matching game/emelephant.c
+Matching game/emvclbroom.c
+Matching game/emvclsword.c
+Matching game/player.c
+Matching game/ghrecorder.c
+Matching game/mpcoll.c
+Matching game/mplib.c
+Matching game/itcommon.c
+Matching game/itlib.c
+Matching game/stage.c
+Matching game/cpinputsample.c
+Matching game/simpleshadowmobj.c
+Matching game/simpleshadowpobj.c
+Matching game/legendarylib.c
+Matching game/a2d_raceinfo.cpp cflags=cxx
+Matching game/fn_802B4D10.cpp cflags=cxx
+Matching game/a2d_enemymgr.cpp cflags=cxx
+Matching game/a2d_kirbyeffector.cpp cflags=cxx
+Matching game/a2d_bg4000.cpp cflags=cxx
+Matching game/a2d_missilemgr.cpp cflags=cxx
+Matching game/a2d_gamecamera.cpp cflags=cxx
+Matching game/a2d_stardust.cpp cflags=cxx
+Matching game/a2d_game_audio.cpp cflags=cxx
+Matching game/a2d_effectrearhide.cpp cflags=cxx
+Matching game/a2d_spherebase.cpp cflags=cxx
+Matching game/a2d_cylinderbase.cpp cflags=cxx
+Matching lib/net/IP.c mw_version=GC/1.2.5n cflags=dsock
+Matching lib/net/IPArp.c mw_version=GC/1.2.5n cflags=dsock
+Matching lib/net/IPIcmp.c mw_version=GC/1.2.5n cflags=dsock
+Matching lib/net/IPRoute.c mw_version=GC/1.2.5n cflags=dsock
+Matching lib/net/IPLcp.c mw_version=GC/1.2.5n cflags=dsock
+Matching lib/net/IPIpcp.c mw_version=GC/1.2.5n cflags=dsock
+Matching lib/net/IPPap.c mw_version=GC/1.2.5n cflags=dsock
+Matching lib/net/IPChap.c mw_version=GC/1.2.5n cflags=dsock
+Matching lib/net/IPPPP.c mw_version=GC/1.2.5n cflags=dsock
+Matching lib/net/IPPPPoE.c mw_version=GC/1.2.5n cflags=dsock
+Matching lib/net/IPTcp.c mw_version=GC/1.2.5n cflags=dsock
+Matching lib/net/IPTcpOutput.c mw_version=GC/1.2.5n cflags=dsock
+Matching lib/net/IPTcpTimer.c mw_version=GC/1.2.5n cflags=dsock
+Matching lib/net/IPTcpUser.c mw_version=GC/1.2.5n cflags=dsock
+Matching lib/net/IPTcpTimeWait.c mw_version=GC/1.2.5n cflags=dsock
+Matching lib/net/IPDns.c mw_version=GC/1.2.5n cflags=dsock
+Matching lib/net/IPUdp.c mw_version=GC/1.2.5n cflags=dsock
+Matching lib/net/IPEther.c mw_version=GC/1.2.5n cflags=dsock
+Matching game/mnlanconnect.c
+Matching game/mnbestrappos.c
+Matching game/mnbestrapnum.c
+Matching game/mnbestrapsicon.c
+Matching game/mnbestrapkicon.c
+Matching game/clobject.c
+Matching game/rdcam.c
+Matching game/rdhit.c
+Matching game/rdmodel.c
+Matching game/rdenvcoll.c
+Matching game/rdscript.c
+Matching game/rdeffect.c
+Matching game/rdkirbycopyfreeze.c
+Matching game/rddededehammer.c
+Matching game/vclib.c
+Matching game/vcscript.c
+Matching game/vclightuser.c
+Matching game/emscript.c
+Matching game/emmap.c
+Matching game/emextrajobj.c
+Matching game/wnscript.c
+Matching game/itdata.c
+Matching game/itcoll.c
+Matching game/a2d_colljobj.cpp cflags=cxx
+Matching game/collision.c
+Matching game/trigger.c
+Matching game/cldamage.c
+Matching game/rider.c
+Matching game/rdgx.c
+Matching game/rddata.c
+Matching game/rdstatetable.c
+Matching game/rdattr.c
+Matching game/rdaudio.c
+Matching game/rdenemy.c
+Matching game/rditem.c
+Matching game/rdyaku.c
+Matching game/rdhitlag.c
+Matching game/rdpatchtimer.c
+Matching game/rdhittrigger.c
+Matching game/rdability.c
+Matching game/rdready.c
+Matching game/rdatkrec.c
+Matching game/rdko.c
+Matching game/rdkirbyplasmaeffect.c
+Matching game/rdkirbycopyshuffle.c
+Matching game/rdkirbycopyfire.c
+Matching game/rdkirbycopywheel.c
+Matching game/rdkirbycopysleep.c
+Matching game/rdkirbycopymike.c
+Matching game/rdkirbymove.c
+Matching game/rdkirbygetoffdamage.c
+Matching game/rddededehammerattack.c
+Matching game/rdmetaknightready.c
+Matching game/rdmetaknightreadypushstart.c
+Matching game/rdmetaknightreadypushend.c
+Matching game/rdmetaknightrun.c
+Matching game/rdmetaknightpushstart.c
+Matching game/rdmetaknightpush.c
+Matching game/rdmetaknightpushend.c
+Matching game/rdmetaknightpushforward.c
+Matching game/rdmetaknightfly.c
+Matching game/rdmetaknightpitchup.c
+Matching game/rdmetaknightpitchdown.c
+Matching game/rdmetaknightacceln.c
+Matching game/rdmetaknightaccelnend.c
+Matching game/rdmetaknightaccelf.c
+Matching game/rdmetaknightaccelfend.c
+Matching game/rdmetaknightrebound.c
+Matching game/rdmetaknightlanding.c
+Matching game/rdmetaknightdrop.c
+Matching game/rdmetaknightfalldeath.c
+Matching game/rdmetaknightrebirth.c
+Matching game/rdmetaknightquickspinturn.c
+Matching game/rdmetaknightspinturn.c
+Matching game/rdmetaknightspinturnend.c
+Matching game/rdmetaknightsword.c
+Matching game/rdmetaknightswordattack.c
+Matching game/machine.c
+Matching game/vcstatetable.c
+Matching game/vcgx.c
+Matching game/vcparam.c
+Matching game/vccommon.c
+Matching game/vcmap.c
+Matching game/vcshadow.c
+Matching game/vcparts.c
+Matching game/vccamera.c
+Matching game/vcselect.c
+Matching game/vcadhere.c
+Matching game/vceffect.c
+Matching game/vcanim.c
+Matching game/vccoll.c
+Matching game/vcmove.c
+Matching game/vchittrigger.c
+Matching game/vchitlag.c
+Matching game/vcitem.c
+Matching game/vcbump.c
+Matching game/vcrumble.c
+Matching game/vcaudio.c
+Matching game/vcarrow.c
+Matching game/vcgenerator.c
+Matching game/vcslot.c
+Matching game/vcformation.c
+Matching game/vcmash.c
+Matching game/vclight.c
+Matching game/vcdamagesfx.c
+Matching game/vcrider.c
+Matching game/vcairflow.c
+Matching game/vcwait.c
+Matching game/vcboard.c
+Matching game/vcblueimpulsewait.c
+Matching game/vcactiondamage.c
+Matching game/vcactiondamagefire.c
+Matching game/vcactiondamagecutup.c
+Matching game/vcactiondamagespin.c
+Matching game/vcactiondamageelec.c
+Matching game/vcactiondamagenumb.c
+Matching game/vclandingmotion.c
+Matching game/vcactiondamageice.c
+Matching game/vcactiondamagesleep.c
+Matching game/vcactiondamagesleepend.c
+Matching game/vcactionsleep.c
+Matching game/vcactionquickspinturn.c
+Matching game/vcactionspinturn.c
+Matching game/vcactionspinturnend.c
+Matching game/vctakeoff.c
+Matching game/vclandslope.c
+Matching game/vcland.c
+Matching game/vcsuperjump.c
+Matching game/vcrail.c
+Matching game/vcyaku.c
+Matching game/vcdevice.c
+Matching game/vcko.c
+Matching game/vcbreakdownwait.c
+Matching game/vcattack.c
+Matching game/vcfalldeath.c
+Matching game/vcrebirth.c
+Matching game/vcdrop.c
+Matching game/vcgondola.c
+Matching game/vccannon.c
+Matching game/vcrailchange.c
+Matching game/vcstar.c
+Matching game/vcstarslope.c
+Matching game/vcstareffect.c
+Matching game/vcstarbump.c
+Matching game/vcstarairnoise.c
+Matching game/vcstarwaitstop.c
+Matching game/vcstarwaitrun.c
+Matching game/vcstarwaitfly.c
+Matching game/vcstaradhere.c
+Matching game/vcstarready.c
+Matching game/vcstarreadypush.c
+Matching game/vcstarrun.c
+Matching game/vcstarfly.c
+Matching game/vcstarflypush.c
+Matching game/vcstarlanding.c
+Matching game/vcstardrop.c
+Matching game/vcstarfalldeath.c
+Matching game/vcstarrebirth.c
+Matching game/vcstarrailrun.c
+Matching game/vcstarrailrunpush.c
+Matching game/vcstarrailchange.c
+Matching game/vcstargondola.c
+Matching game/vcstarcannon.c
+Matching game/vcstarhydra.c
+Matching game/vcstarformula.c
+Matching game/vcstarturbo.c
+Matching game/vcstarwagon.c
+Matching game/vcwheelbump.c
+Matching game/vcwheelwaitstop.c
+Matching game/vcwheelwaitrun.c
+Matching game/vcwheelwaitjump.c
+Matching game/vcwheeladhere.c
+Matching game/vcwheelready.c
+Matching game/vcwheelreadypushstart.c
+Matching game/vcwheelreadypush.c
+Matching game/vcwheelreadypushend.c
+Matching game/vcwheelfalldeath.c
+Matching game/vcwheelrebirth.c
+Matching game/vcwheelrailrun.c
+Matching game/vcwheelrailrunpushstart.c
+Matching game/vcwheelrailrunpush.c
+Matching game/vcwheelrailrunpushend.c
+Matching game/vcwheelrailchange.c
+Matching game/vcwheelgondola.c
+Matching game/vcwheelcannon.c
+Matching game/vcwheelrunpushstart.c
+Matching game/vcwheelrunpush.c
+Matching game/vcwheelrunpushforward.c
+Matching game/vcwheelrunpushend.c
+Matching game/vcwheeljump.c
+Matching game/vcwheeljumppush.c
+Matching game/vcwheellanding.c
+Matching game/emdata.c
+Matching game/emcommon.c
+Matching game/emshadow.c
+Matching game/emtrigger.c
+Matching game/emcoll.c
+Matching game/emparts.c
+Matching game/emupdate.c
+Matching game/emstatetable.c
+Matching game/emcapture.c
+Matching game/emremoved.c
+Matching game/emlib.c
+Matching game/empass.c
+Matching game/emdamage.c
+Matching game/emknockback.c
+Matching game/emeffect.c
+Matching game/emaudio.c
+Matching game/emsuperjump.c
+Matching game/emrailrun.c
+Matching game/emcannon.c
+Matching game/emcodayl.c
+Matching game/wncommon.c
+Matching game/wnparam.c
+Matching game/wnanim.c
+Matching game/wncoll.c
+Matching game/wnparts.c
+Matching game/wndamage.c
+Matching game/wnefgroup.c
+Matching game/wneffect.c
+Matching game/wnmap.c
+Matching game/wnattack.c
+Matching game/wnhitlag.c
+Matching game/wnshadow.c
+Matching game/wnaudio.c
+Matching game/wnlib.c
+Matching game/wnguidedmove.c
+Matching game/wnguided.c
+Matching game/plgamestats.c
+Matching game/plclearcheckerlib.c
+Matching game/pltrick.c
+Matching game/preload.c
+Matching game/ghost.c
+Matching game/ghlib.c
+Matching game/efcallback.c
+Matching game/efdata.c
+Matching game/eflib.c
+Matching game/efrequest.c
+Matching game/efptcl.c
+Matching game/efrequest2.c
+Matching game/efdraw.c
+Matching game/efanime.c
+Matching game/efargs.c
+Matching game/efcheckcreate.c
+Matching game/mpcollreport.c
+Matching game/mpmath.c
+Matching game/mpsphereface.c
+Matching game/mpresponse.c
+Matching game/mpaabb.c
+Matching game/mpctrlseg.c
+Matching game/mpzone.c
+Matching game/mpairflow.c
+Matching game/mpmovingjoint.c
+Matching game/mpsavedrail.c
+Matching game/itparam.c
+Matching game/itanim.c
+Matching game/itscript.c
+Matching game/itparts.c
+Matching game/itstatetable.c
+Matching game/ittrigger.c
+Matching game/itevent.c
+Matching game/itmap.c
+Matching game/iteffect.c
+Matching game/itexpire.c
+Matching game/itdamage.c
+Matching game/itaudio.c
+Matching game/itbreak.c
+Matching game/itshadow.c
+Matching game/cpu.c
+Matching game/cpcmdscript.c
+Matching game/cpriderstate.c
+Matching game/cpdata.c
+Matching game/cpmapdata.c
+Matching game/cpprofile.c
+Matching game/cpcheer.c
+Matching game/cpcheerevent.c
+Matching game/endingcity.c
+Matching game/endingtext.c
+Matching game/legendarymachine.c
+Matching game/legendarypiece.c
+Matching game/a2d_game_lib.cpp cflags=cxx
+Matching game/a2d_gamemodemgr.cpp cflags=cxx
+Matching game/a2d_gamehistory.cpp cflags=cxx
+Matching game/a2d_gamemenu.cpp cflags=cxx
+Matching game/a2d_selectmode.cpp cflags=cxx
+Matching game/a2d_racepanel.cpp cflags=cxx
+Matching game/a2d_ghostplayer.cpp cflags=cxx
+Matching game/a2d_kirbyjointcopy.cpp cflags=cxx
+Matching game/a2d_kirbyjointanim.cpp cflags=cxx
+Matching game/a2d_kirbysound.cpp cflags=cxx
+Matching game/a2d_kirbyfolder.cpp cflags=cxx
+Matching game/a2d_stickinput.cpp cflags=cxx
+Matching game/a2d_route.cpp cflags=cxx
+Matching game/a2d_grindrail.cpp cflags=cxx
+Matching game/a2d_collsphere.cpp cflags=cxx
+Matching game/a2d_checkline.cpp cflags=cxx
+Matching game/a2d_itemmgr.cpp cflags=cxx
+Matching game/a2d_itemball.cpp cflags=cxx
+Matching game/a2d_allitem.cpp cflags=cxx
+Matching game/a2d_embermgr.cpp cflags=cxx
+Matching game/a2d_smokemgr.cpp cflags=cxx
+Matching game/a2d_grenademgr.cpp cflags=cxx
+Matching game/a2d_kurakko.cpp cflags=cxx
+Matching game/a2d_chickmgr.cpp cflags=cxx
+Matching game/a2d_simpleshadowmgr.cpp cflags=cxx
+Matching game/a2d_color.cpp cflags=cxx
+Matching game/a2d_tuningdb.cpp cflags=cxx
+Matching game/a2d_rumbleinfo.cpp cflags=cxx
+Matching game/a2d_soundhandle.cpp cflags=cxx
+Matching game/a2d_game_effect.cpp cflags=cxx
+Matching game/a2d_gameeffectbank.cpp cflags=cxx
+Matching game/a2d_effecthandle.cpp cflags=cxx
+Matching game/a2d_effectrun.cpp cflags=cxx
+Matching game/a2d_effectoptionrun.cpp cflags=cxx
+Matching game/a2d_gameeffectimage.cpp cflags=cxx
+Matching game/a2d_postdraw.cpp cflags=cxx
+Matching game/a2d_modeleffect.cpp cflags=cxx
+Matching game/a2d_wipeeffect.cpp cflags=cxx
+Matching game/a2d_effectmapfade.cpp cflags=cxx
+Matching game/a2d_effectlantern.cpp cflags=cxx
+Matching game/a2d_effect_slideblur.cpp cflags=cxx
+Matching game/a2d_gamescript.cpp cflags=cxx
+Matching game/a2d_colorfade.cpp cflags=cxx
+Matching game/a2d_kirbycoloranim.cpp cflags=cxx
+Matching game/a2d_refract.cpp cflags=cxx
+Matching game/a2d_cpuobstaclemgr.cpp cflags=cxx
+Matching game/a2d_quake.cpp cflags=cxx
+Matching game/a2d_box.cpp cflags=cxx
+Matching game/a2d_saveicons.cpp cflags=cxx
+Matching game/fl_cobj.cpp cflags=cxx
+Matching game/a2d_colldobjdesc.cpp cflags=cxx
+Matching game/a2d_curve.cpp cflags=cxx
+Matching game/fl_dvddata.cpp cflags=cxx
+Matching game/fl_dvd.cpp cflags=cxx
+Matching game/fl_fontlayout.cpp cflags=cxx
+Matching game/fl_heap.cpp cflags=cxx
+Matching game/fl_jobj.cpp cflags=cxx
+Matching game/fl_fontcode.cpp cflags=cxx
+Matching game/a2d_autorepeat.cpp cflags=cxx
+Matching game/fl_perfmeter.cpp cflags=cxx
+Matching game/fl_scene.cpp cflags=cxx
+Matching game/fl_texture.cpp cflags=cxx
+Matching game/fl_archivetexture.cpp cflags=cxx
+Matching game/a2d_debuggrid.cpp cflags=cxx
+Matching game/fl_indirectload.cpp cflags=cxx
+Matching game/a2d_window.cpp cflags=cxx
+Matching game/a2d_winfont.cpp cflags=cxx
+Matching game/a2d_winstdbase.cpp cflags=cxx
+Matching game/a2d_widgetmenubox.cpp cflags=cxx
+Matching game/a2d_widgetbuttonset.cpp cflags=cxx
+Matching game/a2d_widgetscaleset.cpp cflags=cxx
+Matching game/a2d_widgetgraph.cpp cflags=cxx
+Matching game/a2d_widgetentry.cpp cflags=cxx
+Matching game/a2d_filefolder.cpp cflags=cxx
+Matching game/a2d_widgetrumble.cpp cflags=cxx
+Matching game/a2d_linearcurve.cpp cflags=cxx
+Matching game/__va_arg.c
+Matching lib/wobj.c
+Matching lib/fog.c
+Matching lib/perf.c
+Matching lib/list.c
+Matching lib/object.c
+Matching lib/quatlib.c
+Matching lib/memory.c
+Matching lib/shadow.c
+Matching lib/archive.c
+Matching lib/random.c
+Matching lib/bytecode.c
+Matching lib/particle.c
+Matching lib/psinterpret.c
+Matching lib/generator.c
+Matching lib/psdisp.c
+Matching lib/psdisptev.c
+Matching lib/psappsrt.c
+Matching lib/pslist.c
+Matching lib/hsd_3915.c
+Matching lib/debugconsole_main.c
+Matching lib/dberror.c
+Matching lib/axdriver.c
+Matching lib/dvdsche.c
+Matching lib/synth.c
+Matching lib/gcpmemcard.c cflags=noauto
+Matching lib/gcpmemcardlib.c
+Matching lib/gcpmemcardworker.c
+Matching lib/HVQM4Stream.c
+Matching lib/HVQM4Bufv.c
+Matching lib/HVQM4Bufa.c
+Matching lib/HVQM4PlayerDx.c
+Matching lib/HVQM4DecAudio.c cflags=nosdata
+Matching lib/HVQM4DecSound.c
+Matching lib/net/UPnP.c mw_version=GC/1.2.5n
+Matching lib/net/UPnPHttp.c mw_version=GC/1.2.5n
+Matching lib/net/UPnPSsdp.c mw_version=GC/1.2.5n
+Matching lib/net/UPnPUuid.c mw_version=GC/1.2.5n cflags=dsock
+Matching lib/net/UPnPUri.c mw_version=GC/1.2.5n
+Matching lib/net/UPnPHttpd.c mw_version=GC/1.2.5n
+Matching lib/net/UPnPHttpdResponse.c mw_version=GC/1.2.5n
+Matching lib/net/LAN.c
+Matching lib/net/UPnPDevice.c
